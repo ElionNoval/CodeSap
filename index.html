@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Codesap Tech | Elite Digital Craftsmanship</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500&amp;family=Geist:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "surface-dim": "#141313",
+                "on-surface-variant": "#c4c7c7",
+                "background": "#141313",
+                "surface-variant": "#353434",
+                "secondary-container": "#4a8eff",
+                "on-secondary-fixed-variant": "#004493",
+                "primary-fixed": "#e5e2e1",
+                "surface-container-high": "#2b2a2a",
+                "secondary": "#adc7ff",
+                "primary-fixed-dim": "#c9c6c5",
+                "tertiary-fixed-dim": "#e9c349",
+                "error": "#ffb4ab",
+                "secondary-fixed": "#d8e2ff",
+                "on-tertiary-container": "#917400",
+                "on-primary-fixed": "#1c1b1b",
+                "on-surface": "#e5e2e1",
+                "on-tertiary": "#3c2f00",
+                "on-primary-fixed-variant": "#474646",
+                "on-error": "#690005",
+                "on-secondary-container": "#00285b",
+                "surface-bright": "#3a3939",
+                "surface-tint": "#c9c6c5",
+                "secondary-fixed-dim": "#adc7ff",
+                "inverse-primary": "#5f5e5e",
+                "on-primary": "#313030",
+                "tertiary-container": "#080500",
+                "outline-variant": "#444748",
+                "on-error-container": "#ffdad6",
+                "on-background": "#e5e2e1",
+                "surface-container-highest": "#353434",
+                "surface-container": "#201f1f",
+                "tertiary": "#e9c349",
+                "on-tertiary-fixed": "#241a00",
+                "on-secondary": "#002e68",
+                "surface-container-lowest": "#0e0e0e",
+                "inverse-on-surface": "#313030",
+                "on-secondary-fixed": "#001a41",
+                "on-tertiary-fixed-variant": "#574500",
+                "primary": "#c9c6c5",
+                "inverse-surface": "#e5e2e1",
+                "surface-container-low": "#1c1b1b",
+                "error-container": "#93000a",
+                "outline": "#8e9192",
+                "surface": "#141313",
+                "on-primary-container": "#797777",
+                "tertiary-fixed": "#ffe088",
+                "primary-container": "#050505"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "gutter": "24px",
+                "xl": "80px",
+                "sm": "12px",
+                "base": "8px",
+                "lg": "48px",
+                "container-max": "1440px",
+                "md": "24px",
+                "xs": "4px"
+            },
+            "fontFamily": {
+                "display-lg": ["Montserrat"],
+                "headline-xl": ["Montserrat"],
+                "label-md": ["Geist"],
+                "headline-lg": ["Montserrat"],
+                "body-md": ["Inter"],
+                "label-sm": ["Geist"],
+                "headline-lg-mobile": ["Montserrat"],
+                "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500"}],
+                "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #050505; color: #e5e2e1; }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .orb {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.15;
+        }
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(74, 142, 255, 0.4);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- Atmospheric Orbs -->
+<div class="orb w-[500px] h-[500px] bg-secondary top-[-100px] left-[-100px] animate-pulse"></div>
+<div class="orb w-[400px] h-[400px] bg-tertiary bottom-[10%] right-[5%] animate-bounce opacity-10" style="animation-duration: 10s;"></div>
+<!-- Navigation Shell -->
+<header class="fixed top-0 w-full bg-surface/30 backdrop-blur-xl border-b border-white/10 z-50">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-headline-lg">terminal</span>
+<span class="font-display-lg text-headline-lg font-bold text-on-surface tracking-tighter">Codesap Tech</span>
+</div>
+<nav class="hidden md:flex gap-md items-center">
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#services">Services</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors font-label-md text-label-md" href="#contact">Contact</a>
+<a class="px-6 py-2 bg-secondary text-on-secondary font-bold rounded-full btn-glow transition-all active:scale-95 font-label-md text-label-md" href="https://wa.me/2348155074366">Chat Now</a>
+</nav>
+<button class="md:hidden text-on-surface material-symbols-outlined">menu</button>
+</div>
+</header>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[795px] flex items-center px-gutter max-w-container-max mx-auto py-xl overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg items-center z-10">
+<div class="space-y-md">
+<div class="inline-flex items-center gap-2 px-4 py-1 rounded-full glass-panel border-secondary/30 text-secondary font-label-sm text-label-sm mb-4">
+<span class="material-symbols-outlined text-[14px]">auto_awesome</span>
+<span>THE FUTURE OF DIGITAL INNOVATION</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-white leading-tight">
+                        Transform Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary via-white to-tertiary">Ideas Into Digital Success</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Professional Graphic Design, Website Development, AI Solutions, and Faceless Content Creation tailored for high-performance brands.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a class="px-xl py-4 bg-secondary text-on-secondary font-bold rounded-lg text-center btn-glow transition-all hover:-translate-y-1" href="https://wa.me/2348155074366">
+                            Chat on WhatsApp
+                        </a>
+<a class="px-xl py-4 glass-panel text-on-surface font-bold rounded-lg text-center hover:bg-white/10 transition-all border-white/20" href="#services">
+                            View Services
+                        </a>
+</div>
+</div>
+<div class="relative hidden lg:block">
+<div class="glass-panel p-8 rounded-3xl relative overflow-hidden group">
+<div class="absolute inset-0 bg-gradient-to-br from-secondary/10 to-transparent"></div>
+<img alt="Advanced technology interface" class="rounded-xl w-full h-[500px] object-cover mix-blend-luminosity hover:mix-blend-normal transition-all duration-700" data-alt="An advanced, high-tech digital control interface displayed on multiple floating glass panels. The scene is set in a dark, futuristic laboratory illuminated by glowing cyan and electric blue light trails that pulse like data circuits. Holographic geometric patterns and data visualizations float in the foreground. The mood is sophisticated, echoing elite technological craftsmanship with a focus on dark mode aesthetics and luminous accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0C-Wy5NqHXgS9UHkpxMPemchP8KuILzyC3irnWxmSvpL5l-KtBMpex8kWBbGmF5BuVZrI9g_2-77b_p5K-km78Y3s1yZjHzqaiDNQUDEsW2nGdtozcm0Hiy-UkgvV8DF3FsoEg1lxC-4Y9Ena2K4AloXBhTOqcZkZB7-BnBTY_Xd_0EUeRshG_XZftj4tvWa9zBaOyDCoPTgF6NpN4tU8xXN8CsqkL6fsJdZcfYQqL9k3b7ZJnswXXXD6-JP2KdK5vrddcr-OtZc"/>
+<div class="absolute -bottom-6 -right-6 w-32 h-32 bg-tertiary blur-3xl opacity-30"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Us -->
+<section class="px-gutter max-w-container-max mx-auto py-xl" id="about">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg items-center">
+<div class="md:col-span-5 relative">
+<div class="w-full aspect-square glass-panel rounded-full flex items-center justify-center p-12 border-secondary/20 relative overflow-hidden">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-secondary/5 via-transparent to-transparent"></div>
+<span class="material-symbols-outlined text-[180px] text-secondary opacity-50 select-none" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+</div>
+</div>
+<div class="md:col-span-7 space-y-md">
+<h2 class="font-headline-xl text-headline-xl text-white">Innovation Leader in <span class="text-tertiary">Digital Strategy</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Codesap Tech is more than just a service provider; we are your strategic partner in the digital age. Our team of visionaries combines technical precision with artistic flair to deliver results that transcend standard industry benchmarks. 
+                    </p>
+<div class="grid grid-cols-2 gap-sm pt-4">
+<div class="p-4 glass-panel rounded-xl">
+<h4 class="text-secondary font-display-lg text-headline-lg">99%</h4>
+<p class="text-label-sm font-label-sm uppercase tracking-widest text-on-surface-variant">Client Satisfaction</p>
+</div>
+<div class="p-4 glass-panel rounded-xl">
+<h4 class="text-tertiary font-display-lg text-headline-lg">24/7</h4>
+<p class="text-label-sm font-label-sm uppercase tracking-widest text-on-surface-variant">Global Support</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="px-gutter max-w-container-max mx-auto py-xl bg-surface-container-lowest/50 rounded-[40px]" id="services">
+<div class="text-center mb-xl">
+<h2 class="font-display-lg text-headline-xl text-white mb-4">Elite Service Ecosystem</h2>
+<div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Graphic Design -->
+<div class="glass-panel p-8 rounded-3xl hover:-translate-y-2 transition-transform group cursor-pointer border-white/5 hover:border-secondary/40">
+<div class="w-14 h-14 bg-secondary/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary/20 transition-colors">
+<span class="material-symbols-outlined text-secondary text-headline-lg">brush</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-white mb-4">Graphic Design</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">Stunning visual identities and high-converting marketing materials crafted with surgical precision.</p>
+</div>
+<!-- Web Dev -->
+<div class="glass-panel p-8 rounded-3xl hover:-translate-y-2 transition-transform group cursor-pointer border-white/5 hover:border-secondary/40">
+<div class="w-14 h-14 bg-tertiary/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-tertiary/20 transition-colors">
+<span class="material-symbols-outlined text-tertiary text-headline-lg">code</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-white mb-4">Website Design</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">Blazing-fast, ultra-responsive web experiences that serve as the command center for your brand.</p>
+</div>
+<!-- AI Solutions -->
+<div class="glass-panel p-8 rounded-3xl hover:-translate-y-2 transition-transform group cursor-pointer border-white/5 hover:border-secondary/40">
+<div class="w-14 h-14 bg-secondary/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary/20 transition-colors">
+<span class="material-symbols-outlined text-secondary text-headline-lg">smart_toy</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-white mb-4">AI Solutions</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">Custom AI workflows and automation tools designed to multiply your team's productivity exponentially.</p>
+</div>
+<!-- Faceless Video -->
+<div class="glass-panel p-8 rounded-3xl hover:-translate-y-2 transition-transform group cursor-pointer border-white/5 hover:border-secondary/40">
+<div class="w-14 h-14 bg-tertiary/10 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-tertiary/20 transition-colors">
+<span class="material-symbols-outlined text-tertiary text-headline-lg">movie_filter</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-white mb-4">Faceless Video</h3>
+<p class="text-on-surface-variant text-body-md font-body-md">High-impact video content for social dominance without the need for a camera presence.</p>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="px-gutter max-w-container-max mx-auto py-xl">
+<div class="flex flex-col md:flex-row gap-lg items-center">
+<div class="w-full md:w-1/2">
+<h2 class="font-headline-xl text-headline-xl text-white mb-6">Why High-Growth Companies Choose <span class="text-secondary">Codesap</span></h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-8">We deliver more than just files; we deliver strategic assets designed for long-term ROI and market authority.</p>
+<div class="space-y-4">
+<div class="flex gap-4 items-start">
+<div class="p-2 glass-panel rounded-lg text-secondary">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<h4 class="font-bold text-white">Professional Quality</h4>
+<p class="text-on-surface-variant text-label-md">Elite standards applied to every pixel and line of code.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="p-2 glass-panel rounded-lg text-secondary">
+<span class="material-symbols-outlined">speed</span>
+</div>
+<div>
+<h4 class="font-bold text-white">Fast Delivery</h4>
+<p class="text-on-surface-variant text-label-md">Agile development cycles to keep your business moving at light speed.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="p-2 glass-panel rounded-lg text-secondary">
+<span class="material-symbols-outlined">payments</span>
+</div>
+<div>
+<h4 class="font-bold text-white">Affordable Pricing</h4>
+<p class="text-on-surface-variant text-label-md">Premium services with transparent, value-driven pricing structures.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 grid grid-cols-2 gap-4">
+<div class="aspect-square glass-panel rounded-2xl flex items-center justify-center p-4">
+<img alt="Data visualization" class="w-full h-full object-cover rounded-xl opacity-60 grayscale hover:grayscale-0 transition-all" data-alt="A macro shot of a sleek, dark glass tablet reflecting a complex data visualization dashboard with gold and blue charts. The background is a dimly lit, minimalist office with soft bokeh lighting. The visual style is premium and corporate, emphasizing data-driven success and modern analytical prowess through a luxury tech lens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqK7KvihQ9ws29T_OiNOo_9LBbhGZPkfK5dJ9MzN5xZgcKOMf2imhsiyMyX1EzBD5jtmcAvFBHX_KTnc20StQ00WTRt-CZSZIa_1ElT3wGw8VvBJv080khHONPaU8gYA0W7iA51fHFSOMPzQQDxsd-p8ak-RJzo3QCCYYtNVj4q4n_sa1ZDoo4-l7uiC1sPPfTdvokowY42JqsZ5nFo__gmCT-gotRuIxH_q2cJEWgez80014E3HWbViORTetRgxjB2YzpQG1oBfY"/>
+</div>
+<div class="aspect-square glass-panel rounded-2xl mt-8">
+<div class="p-6 flex flex-col h-full justify-between">
+<span class="material-symbols-outlined text-tertiary text-display-lg" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<p class="font-bold text-white">Award Winning Excellence</p>
+</div>
+</div>
+<div class="aspect-square glass-panel rounded-2xl -mt-8">
+<div class="p-6 flex flex-col h-full justify-between">
+<span class="material-symbols-outlined text-secondary text-display-lg" style="font-variation-settings: 'FILL' 1;">group_add</span>
+<p class="font-bold text-white">500+ Projects Completed</p>
+</div>
+</div>
+<div class="aspect-square glass-panel rounded-2xl flex items-center justify-center p-4">
+<img alt="Global network" class="w-full h-full object-cover rounded-xl opacity-60 grayscale hover:grayscale-0 transition-all" data-alt="A panoramic view of the Earth from space at night, showing glowing city networks connected by luminous blue lines of digital data. The scene is cinematic and futuristic, symbolizing global connectivity and massive scale digital operations. The color palette is dominated by deep obsidian and vibrant electric blue, with hints of starlight gold." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh5Gviv8t9Vh_0zcK_tS9FZnPddS-oTt2i09mWH7oQAVXA6_e-V_PuhF1TMMpIis5Q_-MOQYI-2LJUdTK_8ByUzMFgEspanhbBYZmk-rcJt0SQ2Qo_uRCpAlg6cfyH06bxfnVWNcLO2JovIFnvGxPzuN1qPitNxVy6i07rxLINo7oKkBpF8246ohv8dsNGNsbRE9WTSxLNmCZC7nL_QYUvBWjrIv2oofqbNDEelP7zTbHsHJeQ-d3CWe1yd8i6J3Mp5QaKcMJxaNQ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="px-gutter max-w-container-max mx-auto py-xl" id="contact">
+<div class="glass-panel p-8 md:p-xl rounded-[40px] relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-secondary/5 to-transparent pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg relative z-10">
+<div>
+<h2 class="font-headline-xl text-headline-xl text-white mb-6">Ready to Lead the <span class="text-tertiary">Market?</span></h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-10">Start your journey today with a free consultation. Our experts are standing by to architect your digital empire.</p>
+<div class="flex flex-col gap-6">
+<a class="inline-flex items-center gap-4 group" href="https://wa.me/2348155074366">
+<div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center group-hover:bg-secondary text-secondary group-hover:text-on-secondary transition-all">
+<span class="material-symbols-outlined">forum</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm uppercase tracking-widest text-on-surface-variant">Instant Support</p>
+<p class="text-white font-bold">+234 815 507 4366</p>
+</div>
+</a>
+</div>
+</
